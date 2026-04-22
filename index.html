@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mahmoud Zithar – Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="particle-canvas"></canvas>
+
+  <!-- NAVBAR -->
+  <nav id="navbar">
+    <div class="nav-logo">✦ Portfolio</div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleMenu()">☰</div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="hero-content" data-animate>
+      <p class="greeting">Hello, I'm</p>
+      <h1 class="glitch" data-text="Mahmoud Zithar">Mahmoud Zithar</h1>
+      <!-- ⬆️ CHANGE YOUR NAME ABOVE (both places) -->
+      <p class="tagline" id="typed-output"></p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll Down</span>
+      <div class="mouse"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="container" data-animate>
+      <h2 class="section-title">About Me</h2>
+      <div class="about-grid">
+        <div class="about-image">
+          <!-- 📸 REPLACE src with your photo -->
+          <img src="https://media.licdn.com/dms/image/v2/D4D03AQFW2Gs1wJB4FA/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1718241991645?e=1778112000&v=beta&t=Cevyk7YAMBab8NxgS4iUuuPoqa0BcD-QiobkCi9zswg" alt="Profile" />
+        </div>
+        <div class="about-text">
+          <p>
+            <!-- ✏️ WRITE YOUR BIO HERE -->
+            Software Engineer with experience in fintech systems, core banking development using Temenos
+T24, and backend development with Java and Spring Boot. Experienced in building middle-
+ware solutions, integrating enterprise systems, and delivering scalable applications.
+Additionally equipped with a strong academic and project background in artificial intelligence,
+machine learning, and computer vision.
+          </p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-number" data-target="10">0</span>+
+              <span class="stat-label">Projects</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number" data-target="4">0</span>+
+              <span class="stat-label">Years Experience</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number" data-target="20">0</span>+
+              <span class="stat-label">Technologies</span>
+            </div>
+          </div>
+          <!-- 📄 LINK YOUR RESUME BELOW -->
+          <a href="https://drive.google.com/uc?export=download&id=1MY2TBh_80ipXMPA_W2g16JD-j5qlIK8X" 
+   class="btn btn-primary">
+   Download Resume
+</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE ROADMAP -->
+  <section id="experience" class="section">
+    <div class="container" data-animate>
+      <h2 class="section-title">My Journey 🛣️</h2>
+
+      <div class="road">
+        <!-- Animated car that drives down the road -->
+        <div class="road-car" id="road-car">🚗</div>
+
+        <!-- Road dashed center line -->
+        <div class="road-line"></div>
+
+        <!-- STOP 1 ✏️ EDIT YOUR INFO -->
+        <div class="road-stop left">
+          <div class="road-marker">
+            <div class="marker-pulse"></div>
+            <div class="marker-dot">1</div>
+          </div>
+          <div class="road-card">
+            <div class="road-card-image">
+              <!-- 📸 REPLACE with a photo of the company/campus/office -->
+              <img src="https://www.image2url.com/r2/default/images/1776807826781-9df4deb7-23b8-4583-b255-a2879fd99516.jpg" alt="University" />
+              <div class="road-card-date">2018 – 2022</div>
+            </div>
+            <div class="road-card-body">
+              <div class="road-card-icon">🎓</div>
+              <h3>B.Sc. Computer Science</h3>
+              <h4>📍 Arab Academy for Science, Technology, and Maritime Transport</h4>
+              <p>Graduated with focus on AI, and software engineering CGPA: [3.73 / 4] - Graduation Project: A+
+. Built graduation project: Intelligent Computer Integration Systems.</p>
+              <div class="road-card-tags">
+                <span>AI</span><span>Algorithms</span><span>Data Structure</span><span>Python</span><span>Java</span><span>C</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- STOP 2 ✏️ EDIT YOUR INFO -->
+        <div class="road-stop right">
+          <div class="road-marker">
+            <div class="marker-pulse"></div>
+            <div class="marker-dot">2</div>
+          </div>
+          <div class="road-card">
+            <div class="road-card-image">
+              <!-- 📸 REPLACE with a photo of the company/campus/office -->
+              <img src="https://media.licdn.com/dms/image/v2/C560BAQHAyQn6GA1FQA/company-logo_200_200/company-logo_200_200/0/1631378757426?e=1778112000&v=beta&t=RYc-RRhCJSBU0Tf6zw_5YiLFi4VHPV4cgOrwQCiKSZc" alt="Company 1" />
+              <div class="road-card-date">2022 – 2023</div>
+            </div>
+            <div class="road-card-body">
+              <div class="road-card-icon">🤖</div>
+              <h3>Software Engineer</h3>
+              <h4>📍 PC-Link</h4>
+              <p>Built and maintained Flutter applications and Python tools for business solutions.
+                Conducted data validation ensuring high integrity for software outputs.</p>
+              <div class="road-card-tags">
+                <span>Python</span><span>Flutter</span><span>Computer Vision</span><span>Software Engineering</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- STOP 3 ✏️ EDIT YOUR INFO -->
+        <div class="road-stop left">
+          <div class="road-marker">
+            <div class="marker-pulse"></div>
+            <div class="marker-dot">3</div>
+          </div>
+          <div class="road-card">
+            <div class="road-card-image">
+              <!-- 📸 REPLACE with a photo of the company/campus/office -->
+              <img src="https://www.image2url.com/r2/default/images/1776814942273-f9daf991-ce74-4ba9-9b3d-b960d1374f36.png" alt="Company 2" />
+              <div class="road-card-date">2023 – 2025</div>
+            </div>
+            <div class="road-card-body">
+              <div class="road-card-icon">🏦</div>
+              <h3>Teaching Assistant</h3>
+              <h4>📍 AIU University</h4>
+              <p>Guided students in Python programming, RESTful API design, and Agile practices - Assisted in courses on AI, machine learning, and software engineering.</p>
+              <div class="road-card-tags">
+                <span>Java</span><span>GAN</span><span>AI/ML</span>
+                <span>Python</span><span>Computer Vision</span><span>Deep learning</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- STOP 4 ✏️ EDIT YOUR INFO -->
+        <div class="road-stop right">
+          <div class="road-marker">
+            <div class="marker-pulse"></div>
+            <div class="marker-dot">4</div>
+          </div>
+          <div class="road-card">
+            <div class="road-card-image">
+              <!-- 📸 REPLACE with a photo of the company/campus/office -->
+              <img src="https://www.image2url.com/r2/default/images/1776815460297-ca8639a4-9775-4959-be7c-dbdae61d909a.jpeg" alt="Company 3" />
+              <div class="road-card-date">2024 – Present</div>
+            </div>
+            <div class="road-card-body">
+              <div class="road-card-icon">💻</div>
+              <h3>Software Engineer</h3>
+              <h4>📍 Ejada Systems</h4>
+             <ul>
+  <li>Contributed to core banking projects using the Temenos T24 platform with Java.</li>
+  <li>Developed and maintained middleware services to facilitate seamless communication between T24 and the NewGen frontend system.</li>
+  <li>Identified and resolved vulnerabilities within the middleware layer, enhancing system reliability and security.</li>
+  <li>Built and maintained enterprise applications using Oracle APEX (SQL / PL/SQL).</li>
+</ul>
+              <div class="road-card-tags">
+                <span>Java</span><span>Spring Boot</span><span>Microservices</span><span>Docker</span>
+                <span>Temenos T24</span><span>PL/SQL</span><span>kubernetes</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- STOP 5 ✏️ EDIT YOUR INFO -->
+        <div class="road-stop left">
+          <div class="road-marker">
+            <div class="marker-pulse"></div>
+            <div class="marker-dot">5</div>
+          </div>
+          <div class="road-card">
+            <div class="road-card-image">
+              <!-- 📸 REPLACE with a photo of the company/campus/office -->
+              <img src="https://www.image2url.com/r2/default/images/1776816671564-42e93e69-6dd9-44bc-82f5-b2924af2803e.png" alt="Company 5"  />
+              <div class="road-card-date">2025 – Present</div>
+            </div>
+            <div class="road-card-body">
+              <div class="road-card-icon">🏦</div>
+              <h3>Software Engineer (Outsourced via Ejada Systems)</h3>
+              <h4>📍 Emkan Finance - Riyadh, Saudi Arabia</h4>
+          <p><strong>Key Responsibilities & Contributions:</strong></p>
+<ul>
+  <li>Worked onsite in Riyadh supporting the development of Temenos T24 banking products using Java.</li>
+  <li>Developed and enhanced backend components for core banking services.</li>
+  <li>Diagnosed and resolved issues in Spring Boot microservices within the banking platform.</li>
+  <li>Collaborated with frontend and middleware teams to ensure seamless integration with banking systems.</li>
+</ul>
+              <div class="road-card-tags">
+              <span>Java</span><span>Spring Boot</span><span>Microservices</span><span>Docker</span>
+                <span>Temenos T24</span><span>PL/SQL</span><span>kubernetes</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 🔼 COPY A road-stop BLOCK TO ADD MORE STOPS 🔼 -->
+
+        <!-- Road end flag -->
+        <div class="road-end">
+          <div class="road-flag">🏁</div>
+          <p>The road continues...</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+<!-- SKILLS -->
+<section id="skills" class="section section-dark">
+  <div class="container" data-animate>
+    <h2 class="section-title">Technical Skills</h2>
+
+    <div class="skills-grid">
+
+      <!-- Backend -->
+      <div class="skill-card">
+        <div class="skill-icon">☕</div>
+        <h3>Backend Development</h3>
+        <p>Java, Spring Boot,Spring JPA, Microservices, REST APIs</p>
+      </div>
+
+      <!-- Banking -->
+      <div class="skill-card">
+        <div class="skill-icon">🏦</div>
+        <h3>Fintech & Banking</h3>
+        <p>Temenos T24, Middleware Systems, Core Banking</p>
+      </div>
+
+      <!-- AI / ML -->
+      <div class="skill-card">
+        <div class="skill-icon">🤖</div>
+        <h3>AI & Machine Learning</h3>
+        <p>PyTorch, TensorFlow, GAN, Computer Vision, CNNs</p>
+      </div>
+
+      <!-- Data -->
+      <div class="skill-card">
+        <div class="skill-icon">📊</div>
+        <h3>Data Science</h3>
+        <p>Scikit-learn, Data Modeling, Statistical Analysis</p>
+      </div>
+
+      <!-- Databases -->
+      <div class="skill-card">
+        <div class="skill-icon">🗄️</div>
+        <h3>Databases</h3>
+        <p>SQL, MongoDB, MySql, SQLite, Oracle APEX (PL/SQL)</p>
+      </div>
+
+      <!-- Visualization -->
+      <div class="skill-card">
+        <div class="skill-icon">📈</div>
+        <h3>Data Visualization</h3>
+        <p>Power BI, Tableau, Matplotlib, Seaborn</p>
+      </div>
+
+      <!-- Tools -->
+      <div class="skill-card">
+        <div class="skill-icon">⚙️</div>
+        <h3>Tools & Technologies</h3>
+        <p>Git, GitHub, Docker, AWS, CI/CD</p>
+      </div>
+
+      <!-- Soft Skills -->
+      <div class="skill-card">
+        <div class="skill-icon">🧠</div>
+        <h3>Soft Skills</h3>
+        <p>Problem Solving, Teamwork, Communication</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <div class="container" data-animate>
+      <h2 class="section-title">Projects</h2>
+      <div class="project-filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="App">App</button>
+        <button class="filter-btn" data-filter="AI/ML">AI/ML</button>
+        <button class="filter-btn" data-filter="other">Other</button>
+      </div>
+      <div class="projects-grid">
+
+        <!--
+          ============================================================
+          🔽 PROJECT CARDS — COPY & EDIT THIS BLOCK FOR EACH PROJECT 🔽
+          ============================================================
+          ➡️ Replace the image src with a screenshot of your project
+          ➡️ Replace the title, description, and links
+          ➡️ Change data-category to "web", "app", or "other"
+        -->
+
+        <!-- PROJECT 1 -->
+        <div class="project-card" data-category="App">
+          <div class="project-image">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.Sp1fINkNTVCOIH4uJZXYvwHaEK?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Project 1" />
+            <div class="project-overlay">
+              <a href="https://your-live-site-link.com" target="_blank" class="overlay-btn">🔗 Live</a>
+              <a href="https://github.com/abou-zithar/online-Market-Store" target="_blank" class="overlay-btn">💻 Code</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Online Market Store</h3>
+            <p>A microservices-based online marketplace built using Java 17 and Spring Boot.
+The system is designed with scalability and modularity in mind, 
+where each service is independently
+ deployable and communicates via REST APIs.!</p>
+            <div class="project-tags">
+              <span>Java</span>
+<span>Spring Boot</span>
+<span>MongoDB</span>
+<span>MySQL</span>
+<span>Testcontainers</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- PROJECT 2 -->
+        <div class="project-card" data-category="AI/ML">
+          <div class="project-image">
+            <img src="https://private-user-images.githubusercontent.com/43099687/353599220-bde45ce1-17e3-49de-a846-ecf70607603c.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NzY3OTY1NzksIm5iZiI6MTc3Njc5NjI3OSwicGF0aCI6Ii80MzA5OTY4Ny8zNTM1OTkyMjAtYmRlNDVjZTEtMTdlMy00OWRlLWE4NDYtZWNmNzA2MDc2MDNjLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA0MjElMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwNDIxVDE4MzExOVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWMxOGRkOWRkNDM1YjNjMWE0YmFlODIyMGYwMjk1Y2RiZmZiZTZhNTE5MmZlZDU0YTRiZmQ5MDI5YTQ0MmUxM2QmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.a1nzAeMIcka5hYyW0wHws_gFwzE5QA4TPjfzHisDpwg" alt="Project 2" />
+            <div class="project-overlay">
+              <a href="https://github.com/abou-zithar/Computer-vision-Project-4-Football-Analysis-system" target="_blank" class="overlay-btn">💻 Code</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Football Analysis system</h3>
+             <p>This project utilizes various computer vision
+              techniques to analyze and process images and videos, 
+              specifically focusing on object detection, segmentation, 
+              optical flow, and perspective transformation.
+</p>
+
+            <div class="project-tags">
+              <span>YOLOv8</span><span>KMeans Clustering</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- PROJECT 3 -->
+        <div class="project-card" data-category="AI/ML">
+          <div class="project-image">
+    <img src="https://source.roboflow.com/NQLenW5d0fhIAVO4eqvfvfNUsAD3/STdYA4lRl2nc2xxYvSoC/original.jpg" alt="Project 3" />
+            <div class="project-overlay">
+              <a href="https://github.com/abou-zithar/Video_shop_Camera_Classifcation" target="_blank" class="overlay-btn">💻 Code</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Video Classification for Detecting Shoplifting</h3>
+            <p>This project aims to classify videos into two categories:
+               shop lifters and non shop lifters using a Convolutional Neural Network 
+               (CNN) architecture. The project uses a dataset of labeled videos and
+                applies a 3D CNN architecture to analyze 
+              the temporal and spatial features from the input videos.</p>
+            <div class="project-tags">
+              <span>Python</span><span>Django</span><span>3D convolutional layers</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- PROJECT 4 -->
+        <div class="project-card" data-category="other">
+          <div class="project-image">
+            <img src="https://www.image2url.com/r2/default/images/1776800098836-7397dd80-d6e9-42a3-8e79-4e2e16e9e9e9.png" alt="Project 4" />
+            <div class="project-overlay">
+              <a href="https://github.com/abou-zithar/intelligent-computer-integration-systems" target="_blank" class="overlay-btn">💻 Code</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>intelligent computer integration systems [Graduation Project]</h3>
+            <p>Intelligent Computer Integration Systems
+               is a cross-platform Flutter application designed to act 
+               as a smart assistant for building PCs. It helps users choose and assemble
+                compatible computer components through a clean, user-friendly interface available 
+                on mobile and web.
+
+</p>
+            <div class="project-tags">
+            <span>Flutter</span>
+<span>Firebase</span>
+<span>State Management</span>
+            </div>
+          </div>
+        </div>
+
+        <!--
+          🔼 COPY ANY PROJECT CARD BLOCK ABOVE AND PASTE HERE TO ADD MORE 🔼
+        -->
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section section-dark">
+    <div class="container" data-animate>
+      <h2 class="section-title">Get In Touch</h2>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item">📧 <a href="mailto:your@email.com">mahmoudabouzit@gmail.com</a></div>
+          <div class="contact-item">📍 Alexandria, Egypt</div>
+          <div class="contact-socials">
+            <!-- ✏️ REPLACE # WITH YOUR ACTUAL LINKS -->
+            <a href="https://github.com/abou-zithar" target="_blank" class="social-btn">GitHub</a>
+            <a href="https://www.linkedin.com/in/abou-zithar/" target="_blank" class="social-btn">LinkedIn</a>
+          </div>
+        </div>
+
+<form class="contact-form"
+  action="https://formspree.io/f/xyklneva"
+  method="POST">
+
+  <!-- REPLACE "YOUR_FORMSPREE_ID" above with your
+       actual Formspree form ID (e.g., "xrgvabcd") -->
+
+  <input type="text" name="name" placeholder="Your Name" required />
+
+  <input type="email" name="email" placeholder="Your Email" required />
+
+  <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+
+  <button type="submit" class="btn btn-primary">
+    Send Message
+  </button>
+
+</form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Mahmoud Zithar</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
